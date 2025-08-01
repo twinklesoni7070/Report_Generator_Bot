@@ -1,0 +1,24 @@
+Student Report
+Name: geet soni
+ID: 5
+
+Scores:
+  Math: 90
+  Science: 55
+  English: 66
+
+Survey Ratings (1-5):
+  Participation: 88
+  Confidence: 5
+  Homework: 4
+  Teamwork: 4
+
+Strengths:
+  - Math
+  - Participation
+  - Confidence
+  - Homework
+  - Teamwork
+
+Areas for Improvement:
+  - Science
